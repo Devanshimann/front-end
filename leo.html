@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Leonardo da Vinci Profile</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(141deg, rgba(234,223,212,1) 0%, rgba(163,129,96,1) 100%);
+    }
+
+    .container {
+      max-width: 1440px;
+      height: 1024px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    nav {
+      position: absolute;
+      top: 70px;
+      left: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 35px;
+      width: 199px;
+      align-items: flex-end;
+    }
+
+    .card {
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      width: 100%;
+      text-align: center;
+    }
+
+    .card img {
+      width: 105px;
+      height: 148px;
+      object-fit: cover;
+      margin-top: -10px;
+      margin-bottom: -10px;
+    }
+
+    .card:first-child img {
+      width: 151px;
+      height: 169px;
+      border-radius: 27px;
+    }
+
+    .card button {
+      background: transparent;
+      border: none;
+      font-size: 21px;
+      color: #1f1308;
+      padding: 10px 0;
+      cursor: pointer;
+    }
+
+    .main-content {
+      position: absolute;
+      top: 164px;
+      left: 274px;
+      width: 610px;
+      display: flex;
+      flex-direction: column;
+      gap: 118px;
+    }
+
+    h1 {
+      font-size: 66px;
+      background: linear-gradient(90deg, rgba(31,19,9,1) 8%, rgba(133,82,37,1) 74%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-family: 'Inria Serif', serif;
+      font-weight: bold;
+    }
+
+    p {
+      font-size: 38px;
+      color: #805026;
+    }
+
+    .art-image {
+      position: absolute;
+      top: 154px;
+      left: 911px;
+      width: 478px;
+      height: 627px;
+    }
+
+    .art-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <nav>
+      <div class="card">
+        <img src="" alt="Leonardo da Vinci">
+        <button>Leonardo da Vinci</button>
+      </div>
+      <div class="card">
+        <img src="" alt="Vincent van Gogh">
+        <button>Vincent van Gogh</button>
+      </div>
+      <div class="card">
+        <img src="" alt="Pablo Picasso">
+        <button>Pablo Picasso</button>
+      </div>
+      <div class="card">
+        <img src="" alt="Frida Kahlo">
+        <button>Frida Kahlo</button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <header>
+        <h1>Leonardo da Vinci</h1>
+      </header>
+
+      <section>
+        <p>
+          An Italian Renaissance artist best known for The Mona Lisa and The
+          Last Supper. He was not only a painter but also an inventor,
+          scientist, and engineer, known for his detailed studies of the
+          human body and nature.
+        </p>
+      </section>
+    </div>
+
+    <!-- Artwork Image -->
+    <div class="art-image">
+      <img src="" alt="Renaissance artwork">
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill Hire X</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 24px;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+    }
+    .get-started {
+      background-color: #4f46e5;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero {
+      background: radial-gradient(circle at top center, #11142B 0%, #1D2552 100%);
+      color: white;
+      text-align: center;
+      padding: 100px 40px 80px;
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+    .hero .explore-btn {
+      padding: 10px 30px;
+      border: 2px solid white;
+      background: transparent;
+      color: white;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 60px;
+      background: #1e1c7d;
+    }
+   /* .feature-card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 10px;
+      color: white;
+      max-width: 300px;
+      text-align: center;
+      backdrop-filter: blur(5px);
+    }
+*/
+    .hero-cards {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  max-width: 280px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+    .section-2 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 60px;
+      gap: 40px;
+    }
+    .section-2-text {
+      flex: 1;
+    }
+    .section-2-text h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    .section-2-text p {
+      font-size: 16px;
+      margin-bottom: 30px;
+      max-width: 500px;
+    }
+    .hire-btn {
+      padding: 10px 30px;
+      border: 2px solid #000;
+      background: transparent;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .section-2-img {
+      flex: 1;
+      position: relative;
+    }
+    .section-2-img img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    .metrics {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .features,
+      .section-2 {
+        flex-direction: column;
+        padding: 40px 20px;
+      }
+      .section-2-img, .section-2-text {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">Skill Hire X</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Candidates</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="get-started">Get Started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+  <h1>Connect with Top Tech<br> Cloud Professionals</h1>
+  <p>Expert Salesforce and ServiceNow Talent for Your Business Needs</p>
+  <button class="explore-btn">Explore</button>
+
+  <!-- Feature Cards inside Hero -->
+  <div class="hero-cards">
+    <div class="feature-card">
+      <h3>Quality Talent Guaranteed</h3>
+      <p>Thorough psychological evaluations ensure long-term fit.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Reliable Contract Talents</h3>
+      <p>Top-tier contract professionals focus on accountability.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Commitment and Accountability</h3>
+      <p>Dedicated candidates for project ownership and success.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Section 2 -->
+  <section class="section-2">
+    <div class="section-2-text">
+      <h2>Connecting Companies with Top Talent</h2>
+      <p>SkillHireX is your trusted partner for contract-to-contract hiring specializing in Salesforce and ServiceNow professionals. We ensure quality and commitment through rigorous candidate evaluations.</p>
+      <button class="hire-btn">Hire</button>
+    </div>
+    <div class="section-2-img">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Team Working" />
+      <div class="metrics">
+        150+ <br> 150+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

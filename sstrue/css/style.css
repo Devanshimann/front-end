@@ -1,0 +1,90 @@
+/* NAVBAR STYLES */
+.nav-item {
+    font-size: 25px;
+    font-weight: 200; /* fixed numeric value */
+    text-transform: uppercase;
+    transition: width 2s, height 4s;
+    margin-left: 160px;
+}
+
+.nav-link {
+    color: rgb(16, 60, 80);
+}
+.nav-link:hover {
+    color: rgb(60, 68, 71);
+}
+
+.navbar {
+    background: #a0bbd1;
+}
+
+/* VIDEO BACKGROUND */
+#background-video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: -3;
+}
+
+/* BUTTONS */
+.contact, .signin, .login, .btn-outline-info {
+    height: 70px;
+}
+.contact {
+    width: 30%;
+    background: #317ab4;
+    color: black;
+    margin-left: 30px;
+}
+.signin {
+    margin-left: 10px;
+    margin-right: 70px;
+    font-size: 18px;
+    background: #769bd1;
+}
+.signin:hover {
+    color: aliceblue;
+    background: #486187;
+}
+.login {
+    margin-left: 30px;
+    font-size: 18px;
+    background: #769bd1;
+}
+.login:hover {
+    color: aliceblue;
+    background: #486187;
+}
+.btn-outline-info {
+    background: #82939b;
+    width: 80px;
+}
+.btn-outline-info:hover {
+    background: #425b67;
+}
+
+/* CAROUSEL */
+.carousel-inner {
+    height: 1000px; /* merged duplicate */
+}
+.carousel-control-prev, .carousel-control-next {
+    margin-bottom: 280px;
+}
+
+/* CONTAINERS */
+.conainerr {
+    text-align: center;
+    margin-bottom: 90px;
+    color: #642424;
+}
+.yy {
+    margin-top: 20px;
+    color: #000000;
+    text-align: left;
+    margin-left: 10px;
+    margin-
